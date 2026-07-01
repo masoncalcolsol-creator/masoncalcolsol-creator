@@ -1,74 +1,108 @@
-﻿# Mason Perry
+# Mason Perry
 
-**Operational Intelligence Systems Builder**  
-Applied AI • OCR Reconstruction • Human-in-the-Loop Workflows • Logistics Automation
+**Founder, NULLWORKS | Forward-Deployed Product Engineer | Applied AI Workflow Systems**
 
-I build software systems that turn messy real-world inputs into structured operational intelligence.
+[Portfolio](https://mason-portfolio-phi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mason-perry/) · Phoenix, Arizona
 
-My background is industrial logistics automation: high-speed package sorting, OCR camera workflows, robotics-adjacent infrastructure, networking, troubleshooting, and live production recovery. My software work extends that same mindset into applied AI tools that survive ugly real-world conditions.
+## From real work to working software
+
+I turn expert knowledge, broken workflows, scattered source material, and operational bottlenecks into functional software.
+
+Through **NULLWORKS**, I operate as a one-person forward-deployed discovery and prototyping unit. I direct AI as a digital workforce across workflow discovery, product framing, UX, architecture, implementation, debugging, deployment, and telemetry.
+
+The goal is not to pretend a rapid prototype is production-ready. The goal is to reduce uncertainty early and give specialist teams a validated working frame they can **harden, secure, scale, polish, and operate**.
+
+> Working frame > slide deck
 
 ---
 
-## Live systems
+## Operating loop
+
+**DISCOVER → FRAME → BUILD → DEPLOY → HAND OFF**
+
+### I compress
+
+- Operator and customer discovery
+- Workflow mapping and requirements
+- Product and UX framing
+- Data and system architecture
+- Functional prototype development
+- Deployment, debugging, and telemetry
+
+### The team receives
+
+- A validated workflow
+- Functional deployed software
+- Explicit requirements
+- Structured operational knowledge
+- Source-linked decisions
+- Failure receipts and known unknowns
+- A prioritized hardening backlog
+
+---
+
+## Selected systems
 
 | System | What it proves | Live |
 |---|---|---|
-| **PAPERGOBLIN** | OCR reconstruction, correction workflows, structured packets, backend telemetry | https://papergoblin-landing.vercel.app/ |
-| **CHECKMATE** | Receipt OCR, editable item bubbles, group bill splitting UX | https://checkmate-mvp.vercel.app/ |
-| **NULLWORKS Portfolio** | Live demo hub and operational systems builder positioning | https://nullworks-portfolio.vercel.app/ |
-| **MotoCODEX** | Domain-specific intelligence feed for motorsports data/news | https://github.com/masoncalcolsol-creator/motocodex |
+| **LenderFlow / LENA** | Broker and lender workflow discovery converted into a functional beta with lender fit, edge cases, routing, freshness, source receipts, and human review | [Open beta](https://lf-lender-intake.vercel.app/) |
+| **LegalFlow LF2 / KONRAN** | Source-linked evidence workflows, searchable derivatives, timeline reconstruction, and human-expert authority | [Open dashboard](https://legalflow-lf2-beta.vercel.app/dashboard) |
+| **PAPERGOBLIN** | OCR intake, editable correction, validation, persistence, and reusable human-correction telemetry | [Open prototype](https://ori-intake-papergoblin.vercel.app/) |
+| **ANVIL OI Production Studio / CUTSYNC** | Structured creative intake, media handling, versioning, operator packets, licensing boundaries, and human review | [Open beta](https://anvil-custom-records.vercel.app/) |
+| **CHECKMATE** | Recovery-first receipt OCR, editable reconstruction, and collaborative payment workflow UX | [Open prototype](https://checkmate-mvp.vercel.app/) |
 
 ---
 
-## Current flagship: PAPERGOBLIN
+## Build receipts
 
-PAPERGOBLIN is a live OCR/document-intake system that turns receipts, labels, and scanned chaos into editable correction bubbles, structured operational packets, and backend telemetry.
+### LenderFlow / LENA
 
-Core insight:
+- Several hours of discovery with a working broker
+- Core workflow prototype in roughly **three days**
+- Broader beta expanded over approximately **two weeks**
+- Human review preserved; no automated lending or credit decisions
 
-> The human is not fixing OCR.  
-> The human is labeling reality.  
-> Every correction becomes training signal.
+### PAPERGOBLIN
 
-This is not just an OCR app. It is the operational layer around AI failure: correction, validation, confidence, persistence, telemetry, and recovery.
+- Functional prototype built and deployed in approximately **six hours during an airline flight**
+- Aging laptop, mobile debugging, limited workspace, and airplane Wi-Fi
+- OCR failures and user corrections converted into reusable telemetry
 
----
+### Industrial systems / USPS
 
-## What I build
-
-- Applied AI workflow prototypes
-- OCR reconstruction and document intelligence systems
-- Human-in-the-loop correction interfaces
-- Operational telemetry dashboards
-- Full-stack Next.js / TypeScript / Supabase / Vercel apps
-- Systems that convert messy human workflows into structured software
+- ET-10 electronics technician in high-throughput automation
+- Mechanical, electrical, sensor, controls, OCR, networking, and conveyor fault isolation
+- Traced a recurring **48-feed-chute** failure to installation misalignment rather than software configuration
 
 ---
 
 ## Background advantage
 
-- USPS ET-10 electronics technician
-- Logistics automation
-- OCR package sorting systems
-- Robotics / sensors / networking exposure
-- High-speed operational systems
-- Forklift certified — partly practical, partly curiosity-driven
+My software work is grounded in live operational systems where uptime, ambiguity, fault isolation, recovery, and human judgment matter.
+
+- Industrial automation and logistics
+- OCR and document workflows
+- Root-cause analysis
+- Human-in-the-loop product design
+- Source traceability and operational telemetry
+- Full-stack Next.js / React / TypeScript / Supabase / Vercel delivery
 
 ---
 
-## Role fit
+## Roles I am targeting
 
-- Applied AI Engineer
-- AI Prototyping Engineer
-- Operational Intelligence Engineer
-- Forward Deployed Engineer
-- Technical Product Specialist
-- Solutions Engineer
+- Forward-Deployed Engineer
+- AI Solutions Engineer
+- AI Implementation Engineer
+- Applied AI Product Engineer
+- AI Platform Enablement Engineer
+- Workflow Systems Engineer
 
 ---
 
-## Operating principle
+## Operating principles
 
-I already operate complex systems.
-
-Software is how I make them smarter.
+**Compress the mess.**  
+**Make the process observable.**  
+**Preserve the source.**  
+**Keep the expert in authority.**
