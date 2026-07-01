@@ -2,7 +2,7 @@
 
 **Founder, NULLWORKS | Forward-Deployed Product Engineer | Applied AI Workflow Systems**
 
-[Portfolio](https://mason-portfolio-phi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mason-perry/) · Phoenix, Arizona
+[Portfolio](https://mason-portfolio-phi.vercel.app) · Phoenix, Arizona
 
 ## From real work to working software
 
