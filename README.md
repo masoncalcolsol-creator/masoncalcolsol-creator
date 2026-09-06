@@ -1,8 +1,10 @@
 # Mason Perry
 
-**Founder, NULLWORKS | Operational Intelligence Systems Architect | Forward-Deployed Applied-AI Product Builder**
+**Founder, [NULLWORKS](https://nullworks.systems) | Operational Intelligence Systems Architect | Forward-Deployed Applied-AI Product Builder**
 
-[Portfolio](https://mason-portfolio-phi.vercel.app) · [OI Field Notes](https://mason-portfolio-phi.vercel.app/field-notes) · Phoenix, Arizona
+[NULLWORKS](https://nullworks.systems) · [Field Notes](https://nullworks.systems/field-notes) · [GitHub](https://github.com/NULLWORKS-systems) · Phoenix, Arizona
+
+Company and project work lives in the **[NULLWORKS-systems](https://github.com/NULLWORKS-systems)** GitHub organization.
 
 ## I build the company around the AI
 
@@ -65,13 +67,15 @@ An **OISA** designs the human-readable operating layer connecting:
 
 ## Selected systems
 
+Public catalog: [nullworks.systems/products](https://nullworks.systems/products)
+
 | System | What it proves | Live |
 |---|---|---|
-| **LenderFlow / LENA** | Direct broker discovery converted into a human-reviewed lender-fit and workflow beta with appetite, exceptions, routing, freshness, source receipts, and missing-information checks | [Open beta](https://lf-lender-intake.vercel.app/) |
-| **LegalFlow LF2 / KONRAN** | Source-linked evidence workflows, searchable derivatives, timeline reconstruction, and human-expert authority | [Open dashboard](https://legalflow-lf2-beta.vercel.app/dashboard) |
-| **PAPERGOBLIN** | OCR intake, editable correction, validation, persistence, and reusable human-correction telemetry | [Open prototype](https://ori-intake-papergoblin.vercel.app/) |
-| **ANVIL OI Production Studio / CUTSYNC** | Structured creative intake, media handling, versioning, operator packets, licensing boundaries, and human review | [Open beta](https://anvil-custom-records.vercel.app/) |
-| **CHECKMATE** | Recovery-first receipt OCR, editable reconstruction, and collaborative payment workflow UX | [Open prototype](https://checkmate-mvp.vercel.app/) |
+| **LenderFlow / LENA** | Direct broker discovery converted into a human-reviewed lender-fit and workflow beta with appetite, exceptions, routing, freshness, source receipts, and missing-information checks | [Systems](https://nullworks.systems/products) |
+| **LegalFlow LF2 / KONRAN** | Source-linked evidence workflows, searchable derivatives, timeline reconstruction, and human-expert authority | [Systems](https://nullworks.systems/products) |
+| **PAPERGOBLIN** | OCR intake, editable correction, validation, persistence, and reusable human-correction telemetry | [Systems](https://nullworks.systems/products) |
+| **ANVIL OI Production Studio / CUTSYNC** | Structured creative intake, media handling, versioning, operator packets, licensing boundaries, and human review | [Systems](https://nullworks.systems/products) |
+| **CHECKMATE** | Recovery-first receipt OCR, editable reconstruction, and collaborative payment workflow UX | [Source](https://github.com/NULLWORKS-systems/nullworks-ocr) |
 
 ---
 
@@ -103,11 +107,13 @@ TAC OPS is an independent prototype concept, not an authorized or deployed USPS 
 
 ## OI Field Notes
 
-1. [Let the Expert Expert](https://mason-portfolio-phi.vercel.app/field-notes/let-the-expert-expert)
-2. [When Your AI Assistant Becomes a Company](https://mason-portfolio-phi.vercel.app/field-notes/when-ai-becomes-a-company)
-3. [OI SUITe: The Operating System Around the AI](https://mason-portfolio-phi.vercel.app/field-notes/oi-suite)
-4. [The AI Engineer Builds the Worker. The OI Architect Builds the Company.](https://mason-portfolio-phi.vercel.app/field-notes/the-oi-architect)
-5. [Horse Cart to Toyota: What Workflow Compression Is Worth](https://mason-portfolio-phi.vercel.app/field-notes/horse-cart-to-toyota)
+Library: [nullworks.systems/field-notes](https://nullworks.systems/field-notes)
+
+1. [Let the Expert Expert](https://nullworks.systems/field-notes/let-the-expert-expert)
+2. [When Your AI Assistant Becomes a Company](https://nullworks.systems/field-notes/when-ai-becomes-a-company)
+3. [OI SUITe: The Operating System Around the AI](https://nullworks.systems/field-notes/oi-suite)
+4. [The AI Engineer Builds the Worker. The OI Architect Builds the Company.](https://nullworks.systems/field-notes/the-oi-architect)
+5. [Horse Cart to Toyota: What Workflow Compression Is Worth](https://nullworks.systems/field-notes/horse-cart-to-toyota)
 
 ---
 
